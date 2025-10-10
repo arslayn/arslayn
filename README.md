@@ -119,9 +119,9 @@ Python-based automation scripts for structured data extraction, intelligent logg
 
 ## 📊 GitHub Analytics
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=arslayn&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=arslanur&theme=radical&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=arslayn&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=arslanur&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true)
 
 ---
 
