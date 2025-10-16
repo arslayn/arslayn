@@ -17,8 +17,8 @@
 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arslayn&theme=radical&show_icons=true&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arslayn&layout=compact&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arslanur&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arslanur&layout=compact&theme=radical&hide_border=true)
 
 ## 🛠️ Skills & Technologies
 
@@ -90,10 +90,10 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 [Automation Workflows](https://github.com/arslayn)
+### 🤖 [Automation Workflows](https://github.com/arslanur)
 Intelligent n8n/Make.com automation workflows integrating multiple APIs for improved efficiency and seamless data flow across platforms.
 
-### 📊 [Data Scraping & Logging Tools](https://github.com/arslayn)
+### 📊 [Data Scraping & Logging Tools](https://github.com/arslanur)
 Python-based automation scripts for structured data extraction, intelligent logging, and real-time monitoring to support business operations.
 
 ---
@@ -141,7 +141,7 @@ Python-based automation scripts for structured data extraction, intelligent logg
   <a href="mailto:arslanur.rehman03@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/arslayn" target="_blank">
+  <a href="https://github.com/arslanur" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -149,7 +149,7 @@ Python-based automation scripts for structured data extraction, intelligent logg
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arslayn&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=arslanur&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer)
